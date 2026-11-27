@@ -49,7 +49,7 @@
 | Layer | Technology |
 |-------|------------|
 | **Backend** | Go (Golang) + Gin |
-| **Database** | PostgreSQL  |
+| **Database** | Sqlite  |
 | **Frontend** | React |
 
 
@@ -57,9 +57,9 @@
 
 ## ✨ Key Features
 
-- 🔐 **Role-Based Access Control (RBAC)** — Patients, Doctors, and Admins
+- 🔐 **Role-Based Access Control (RBAC)** — Doctors, and Admins
 - 📁 **Medical Records Management** — Create, view, and share medical records securely
-- 🤝 **Consent Management** — Patients control who can access their medical data
+- 🤝 **Consent Management** —  control who can access their medical data
 
 ---
 
