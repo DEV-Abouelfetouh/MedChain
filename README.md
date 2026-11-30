@@ -29,21 +29,6 @@
 
 ---
 
-## 🗓️ Work Plan
-
-> _(To be completed — describe project phases, milestones, and timeline)_
-
-| Phase | Tasks | Duration | Status |
-|-------|-------|----------|--------|
-| Phase 1 | Requirement analysis & system design | — | ⬜ |
-| Phase 2 | Backend development (Go + Gin) | — | ⬜ |
-| Phase 3 | Database design & integration (PostgreSQL) | — | ⬜ |
-| Phase 4 | Frontend development (React) | — | ⬜ |
-| Phase 5 | Testing & documentation | — | ⬜ |
-
-
----
-
 ## 🛠️ Tech Stack
 
 | Layer | Technology |
@@ -52,14 +37,6 @@
 | **Database** | Sqlite  |
 | **Frontend** | React |
 
-
----
-
-## ✨ Key Features
-
-- 🔐 **Role-Based Access Control (RBAC)** — Doctors, and Admins
-- 📁 **Medical Records Management** — Create, view, and share medical records securely
-- 🤝 **Consent Management** —  control who can access their medical data
 
 ---
 
