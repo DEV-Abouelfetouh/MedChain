@@ -345,17 +345,6 @@ Only the blockchain-style integrity and additional data protection ideas are ide
 
 ---
 
-## 🤝 Contribution
-
-Contributions from the project team should follow the repository's agreed workflow:
-
-1. Create a branch for the change.
-2. Keep changes focused and descriptive.
-3. Test the affected functionality.
-4. Open a pull request for review.
-5. Update documentation when behavior or setup instructions change.
-
----
 
 ## 🎓 Acknowledgment
 
