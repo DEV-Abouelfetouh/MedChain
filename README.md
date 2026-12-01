@@ -24,10 +24,11 @@ The project focuses on secure access to patient information, clear clinical work
 
 | # | Name | Role |
 |---:|---|---|
-| 1 | AbouelFetouh Ashraf Moussa | **Team Leader** |
-| 2 | Ahmed El-Jazzar | Team Member |
-| 3 | Ahmed Abdel-Mardhi | Team Member |
-| 4 | Hazem Mahmoud El-Sayed | Team Member |
+| 1 | Abouelfetouh Ashraf Abouelfetouh Moussa | **Team Leader** |
+| 2 | Hazem Mahmoud el sayed abo el seoud | Team Member |
+| 3 | Ahmed Abdelmordy Mohamed | Team Member |
+| 4 | Ahmed Ayman Mohamed Ahmed | Team Member |
+| 5 | mahmoud radwan qassem shata | Team Member |
 
 ---
 
